@@ -2687,7 +2687,7 @@
     "descriptionEn": "Organizes research questions, target results and supporting evidence in a project dashboard, and assigns research tasks to specialist agents.",
     "repo": "https://github.com/SPYfighting/dsh-science-plugin",
     "npm": "dsh-science-plugin",
-    "version": "0.14.3",
+    "version": "0.15.1",
     "category": "ui",
     "subcategory": "panel"
   },
