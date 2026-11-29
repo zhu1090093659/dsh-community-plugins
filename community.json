@@ -39,6 +39,19 @@
     "subcategory": "memory"
   },
   {
+    "id": "deep-toolbox",
+    "name": "工具用量与启动成本",
+    "nameEn": "Tool usage & startup cost",
+    "author": "JoblessJoe",
+    "description": "看清智能体真正在用哪些工具、哪些经常出错，以及每个工具在每次请求中占用多少 token。每个已安装的工具（内置、插件或 MCP 服务器）都会把完整定义随每次模型请求发送——一个 37 个工具的 MCP 服务器即使从未被调用，也会给每个提示词增加数千 token。插件页新增「工具用量与启动成本」标签：先看摘要（新对话的启动 token、付了却从未用到的 token、失败调用）和通俗建议，再看启动上下文图（内置工具、每个 MCP 服务器和插件、每个 AGENTS.md、系统提示词、技能列表），以及按来源分组的工具表（调用次数、子智能体调用、错误与最近错误信息、平均耗时、结果大小、每次对话的 token）。另提供只读的 toolbox_report 智能体工具，智能体可据此建议用 plugin_manager 关闭从未使用的来源（会先征求你的同意）。直接读取 DSH 自己的会话日志：无钩子、无数据库，数据不离开本机。附带命令行 npx deep-toolbox。零运行时依赖，中英双语。",
+    "descriptionEn": "See which tools your agents actually use, which ones fail, and what each one costs you in every request. Every installed tool (built-in, plugin or MCP server) sends its full definition with every model request, so a 37-tool MCP server adds thousands of tokens to each prompt even if nothing ever calls it. Adds a Tool usage & startup cost tab to the Plugins page: a summary first (startup tokens of a new chat, tokens paid for but never used, failed calls) with plain-language tips, then a startup-context chart (built-in tools, each MCP server and plugin, each AGENTS.md, system prompt, skill list) and per-source tool tables (calls, subagent calls, errors with the latest messages, average time, result size, tokens per chat). A read-only toolbox_report agent tool lets agents suggest turning off unused sources via plugin_manager, which asks you first. Reads dsh's own session logs: no hooks, no database, nothing leaves your machine. Includes a CLI, npx deep-toolbox. Zero runtime dependencies, English and Chinese.",
+    "repo": "https://github.com/JoblessJoe/deep-toolbox",
+    "npm": "deep-toolbox",
+    "version": "0.1.4",
+    "category": "utility",
+    "subcategory": "stats"
+  },
+  {
     "id": "deepseek-harness-auth",
     "name": "DeepSeek Harness Auth",
     "nameEn": "DeepSeek Harness Auth",
@@ -1002,8 +1015,8 @@
     "name": "Engramory 长期记忆",
     "nameEn": "Engramory Long-Term Memory",
     "author": "tinqiao-oss",
-    "description": "长期记忆插件：AI 记住的东西存成普通 markdown 文件（默认在 ~/.dsh/.engramory-memory/），随时能打开看、能改。对话里自动带上记忆索引 MEMORY.md（只列笔记名字），AI 要细节再去读那条笔记；通过 dsh 的文件工具写索引时，若写完后行数超过 200 行且比原来多、或字节数超过 25 KB 且比原来大，写入前拒绝并让 AI 先压缩（已超限时往小里改照常放行；shell 写入不在拦截范围内）。自带记什么、怎么记的规则，对话快要被压缩时提醒 AI 先存记忆；侧栏多一个只读的「记忆」页，标出索引里的坏链接和没进索引的笔记。可选大肥鱼模式，给陪聊角色记共同经历、约定和角色自己的变化。记忆索引会随对话发给所用的模型服务；只有点「检查更新」时才访问 npm 查版本号，其余时间不联网；卸载不删除记忆文件。",
-    "descriptionEn": "Long-term memory for dsh: what the AI remembers is kept as plain markdown files (by default in ~/.dsh/.engramory-memory/) that you can open and edit at any time. The memory index MEMORY.md, which lists only note names, is brought into the conversation automatically, and the AI opens a note when it needs the detail. A write through dsh's file tools that would leave the index over 200 lines or 25 KB, and longer on that count than before, is refused before it lands, and the AI is asked to compact first (a write that shrinks an over-cap index still goes through; shell writes are not intercepted). It ships its own rules for what to remember and how, reminds the AI to save what matters before dsh compacts a long conversation, and adds a read-only Memory page to the sidebar that flags broken index links and notes missing from the index. An optional companion mode lets a chat persona keep shared moments, upcoming plans and its own changes. The memory index is sent to your model provider as part of the conversation; the plugin goes online only when you click Check for updates, to read the latest version number from npm; uninstalling leaves the memory files in place.",
+    "description": "长期记忆插件：AI 记住的东西存成普通 markdown 文件（默认在 ~/.dsh/.engramory-memory/），随时能打开看、能改。对话里自动带上记忆索引 MEMORY.md（只列笔记名字），AI 要细节再去读那条笔记；通过 dsh 的文件工具写索引时，若写完后行数超过 200 行且比原来多、或字节数超过 25 KB 且比原来大，写入前拒绝并让 AI 先压缩（已超限时往小里改照常放行；shell 写入不在拦截范围内）。自带记什么、怎么记的规则，对话快要被压缩时提醒 AI 先存记忆；侧栏多一个只读的「记忆」页，标出索引里的坏链接和没进索引的笔记。可选大肥鱼模式，给陪聊角色记共同经历、约定和角色自己的变化。记忆索引会随对话发给所用的模型服务；插件不向 dsh 以外的地方发任何请求；卸载不删除记忆文件。",
+    "descriptionEn": "Long-term memory for dsh: what the AI remembers is kept as plain markdown files (by default in ~/.dsh/.engramory-memory/) that you can open and edit at any time. The memory index MEMORY.md, which lists only note names, is brought into the conversation automatically, and the AI opens a note when it needs the detail. A write through dsh's file tools that would leave the index over 200 lines or 25 KB, and longer on that count than before, is refused before it lands, and the AI is asked to compact first (a write that shrinks an over-cap index still goes through; shell writes are not intercepted). It ships its own rules for what to remember and how, reminds the AI to save what matters before dsh compacts a long conversation, and adds a read-only Memory page to the sidebar that flags broken index links and notes missing from the index. An optional companion mode lets a chat persona keep shared moments, upcoming plans and its own changes. The memory index is sent to your model provider as part of the conversation; the plugin makes no request to anywhere outside dsh; uninstalling leaves the memory files in place.",
     "repo": "https://github.com/tinqiao-oss/engramory/tree/master/adapters/dsh/plugin",
     "npm": "dsh-engramory",
     "version": "2.1.1",
@@ -1084,7 +1097,7 @@
     "descriptionEn": "The DeepSeek Harness client edition of the Famling pixel pet: Tinglan / Ragdoll cat / Golden Retriever animations in the sidebar footer, a right-click or Shift+F10 hierarchical menu, a role-as-theme content center and unified settings (quiet hours, reduce motion, temporary hide); zero persistent buttons, local-only preferences, no network and no script execution. License: PolyForm-Noncommercial-1.0.0 (non-commercial) with CC BY-NC-SA 4.0 artwork; an unofficial project, not affiliated with DeepSeek.",
     "repo": "https://github.com/PerryLink/dsh-famling",
     "npm": "dsh-famling",
-    "version": "0.14.1",
+    "version": "0.14.3",
     "category": "ui",
     "subcategory": "render"
   },
@@ -2202,6 +2215,19 @@
     "subcategory": "bridge"
   },
   {
+    "id": "dsh-pi-models",
+    "name": "Pi 模型投影",
+    "nameEn": "Pi Models",
+    "author": "omdsh-dev",
+    "description": "把 pi（pi-coding-agent）models.json 里已配置的 provider、模型、密钥与思考档位投影到 DSH 的模型选择器，复用 pi 的模型配置，不必在 DSH 里再填一遍。",
+    "descriptionEn": "Project the providers, models, keys and thinking levels already configured in pi's models.json into the DSH model picker, reusing the pi model configuration instead of entering it again in DSH.",
+    "repo": "https://github.com/omdsh-dev/dsh-pi-models",
+    "npm": "dsh-pi-models",
+    "version": "0.2.0",
+    "category": "tools",
+    "subcategory": "model"
+  },
+  {
     "id": "dsh-pilot",
     "name": "Pilot 浏览器驾驶舱",
     "nameEn": "Pilot Browser Cockpit",
@@ -2677,6 +2703,19 @@
     "version": "0.1.5",
     "category": "tools",
     "subcategory": "api"
+  },
+  {
+    "id": "dsh-science-plugin",
+    "name": "科研工作台",
+    "nameEn": "DSH Science Workbench",
+    "author": "SPYfighting",
+    "description": "在项目面板管理研究问题、目标结果与支持证据，并向专业子代理分派科研任务。",
+    "descriptionEn": "Organizes research questions, target results and supporting evidence in a project dashboard, and assigns research tasks to specialist agents.",
+    "repo": "https://github.com/SPYfighting/dsh-science-plugin",
+    "npm": "dsh-science-plugin",
+    "version": "0.15.1",
+    "category": "ui",
+    "subcategory": "panel"
   },
   {
     "id": "dsh-science-review",
