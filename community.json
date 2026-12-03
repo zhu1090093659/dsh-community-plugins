@@ -1935,6 +1935,19 @@
     "subcategory": "net"
   },
   {
+    "id": "dsh-net-hub",
+    "name": "网络中枢 Net Hub",
+    "nameEn": "DSH Net Hub",
+    "author": "yangdw2024",
+    "description": "零前置依赖的全栈网络与 AI 网关工作台（左侧边栏网络中枢面板 + net_hub 工具）：支持 URL/API 连通性 X 光透视、本机端口雷达（带系统进程保护的安全 Kill PID）、内置 Bearer Token 鉴权的 L7 反向代理共享器与 SSE TTFT 实时抓包、AI 端点测速、Git/npm/pnpm/pip 代理同步，以及 Clash/Mihomo 实时驾驶舱、Caddy 与 Tailscale 只读状态展示。所有高危变更均接入 ctx.approval 人工审批与会话鉴权。",
+    "descriptionEn": "Zero-dependency network and AI gateway workbench (Net Hub sidebar panel + net_hub tool): URL/API X-Ray probe, local port radar with safe PID termination, built-in Bearer-protected L7 reverse-proxy sharer with live redacted SSE/TTFT capture, AI endpoint benchmark, Git/npm/pnpm/pip dev-proxy sync, plus auto-discovered Clash/Mihomo live cockpit, Caddy, and read-only Tailscale status. All mutating/exposure agent actions require ctx.approval and session auth.",
+    "repo": "https://github.com/yangdw2024/dsh-net-hub",
+    "npm": "dsh-net-hub",
+    "version": "3.0.1",
+    "category": "utility",
+    "subcategory": "net"
+  },
+  {
     "id": "dsh-notebook-capture",
     "name": "Notebook 复现采集",
     "nameEn": "Notebook Capture",
