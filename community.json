@@ -1705,6 +1705,19 @@
     "subcategory": "render"
   },
   {
+    "id": "dsh-lovideo",
+    "name": "lovideo 视频",
+    "nameEn": "lovideo Video",
+    "author": "oceanz0312",
+    "description": "在 DeepSeek Harness 对话中用一句话制作多种风格的动态视频：内置「lovideo 导演」预设、侧栏作品管理页与 9 个工具，支持 https://lovideo.ai 平台风格（登录后免费使用，本机运行风格包脚本）、16:9 / 9:16 / 3:4 本机 Chrome 与 ffmpeg 逐帧渲染、离线或云端配音与配乐、参考视频风格蒸馏，以及 MP4 与剪映工程导出。首次使用需按需下载渲染环境（约 150–180 MB，含浏览器、ffmpeg、字体）及默认离线配音与独立 Python 环境（约 1.6–1.9 GB，可改用云端或系统语音）；剪映导出需本机 Python 3，自动导入仅支持 macOS/Windows。",
+    "descriptionEn": "Create styled motion videos in DeepSeek Harness from a single prompt: bundles the lovideo director preset, sidebar manager UI, and 9 tools with free platform styles from https://lovideo.ai (after sign-in; runs style package scripts locally), local Chrome and ffmpeg rendering in 16:9 / 9:16 / 3:4, offline or cloud TTS and music, style distillation from reference videos, and MP4 or Jianying project export. First-time setup downloads missing render dependencies (~150–180 MB for Chrome Headless, ffmpeg, and fonts) and the default offline TTS with an isolated Python runtime (~1.6–1.9 GB; cloud or system voices can be used instead); Jianying export requires local Python 3, with auto-import supported on macOS and Windows.",
+    "repo": "https://github.com/oceanz0312/dsh-lovideo",
+    "npm": "dsh-lovideo",
+    "version": "0.6.9",
+    "category": "agent",
+    "subcategory": "preset"
+  },
+  {
     "id": "dsh-lsp-actions",
     "name": "LSP 动作",
     "nameEn": "LSP Actions",
