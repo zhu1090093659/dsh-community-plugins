@@ -1263,7 +1263,8 @@
     "repo": "https://github.com/z9134/dsh-sixlayer-memory",
     "npm": "dsh-sixlayer-memory",
     "category": "knowledge",
-    "subcategory": "memory"
+    "subcategory": "memory",
+    "version": "2.1.0"
   },
   {
     "id": "dsh-skill-explorer",
