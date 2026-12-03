@@ -406,6 +406,17 @@
     "subcategory": "policy"
   },
   {
+    "id": "dsh-balance-meter",
+    "name": "余额与本轮花费",
+    "nameEn": "Balance and Turn Spend",
+    "author": "L-jh40",
+    "description": "对话栏下方 dock 的余额芯片：显示账户余额、本会话估算花费与「本轮」实时花费，点开是余额分币种明细与花费分桶明细，出错时点击即强制刷新。按官方价格页（每 6 小时抓取，含峰谷时段）和会话实际使用的模型计价，读取 DSH 的 tokenUsage 投影换算金额，并提供 /api/balance/turns 等接口给逐轮花费与用时统计使用。以独立条目（id: balance）渲染，不替换官方统计行；与 dsh-display-polish、dsh-provider-usage、dsh-usage-panel、dsh-clear-usage 同装互不覆盖。BSD-3-Clause，fork 自 Ghost011118/dsh-balance-meter（保留上游版权），相对上游增加逐轮统计、本轮实时显示、峰谷计价与 4 位小数。",
+    "descriptionEn": "A balance chip in the composer dock: account balance, this session's estimated spend and the live spend of the current turn, with a popover splitting balance by currency and spend by token bucket; clicking the chip forces a refresh when something failed. Prices come from the official pricing page (refreshed every 6 hours, peak/off-peak aware) and follow the model that actually served the session; spend is computed from DSH's tokenUsage projection, and /api/balance/turns and friends expose per-turn cost and timing to other plugins. It renders as its own dock entry (id: balance) and does not replace the official stats row; co-installs cleanly with dsh-display-polish, dsh-provider-usage, dsh-usage-panel and dsh-clear-usage. BSD-3-Clause, modified from Ghost011118/dsh-balance-meter with the upstream copyright kept; adds per-turn stats, live current-turn spend, peak/off-peak pricing and 4-decimal money.",
+    "repo": "https://github.com/L-jh40/dsh-balance-meter",
+    "category": "utility",
+    "subcategory": "stats"
+  },
+  {
     "id": "dsh-bankrec",
     "name": "银行对账",
     "nameEn": "Bank Reconciliation",
