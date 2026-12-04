@@ -2232,8 +2232,8 @@
     "name": "Pilot 浏览器驾驶舱",
     "nameEn": "Pilot Browser Cockpit",
     "author": "guo6x",
-    "description": "给 agent 一双会开车的手：零依赖 CDP 浏览器操控（8 个 pilot_* 工具：导航/点击/输入/按键/JS/截图）+ Web GUI 可拖拽驾驶舱面板，无需 Playwright、无需 API key。",
-    "descriptionEn": "Give your agent hands: zero-dependency CDP browser control (8 pilot_* tools: navigate/click/type/keys/eval/screenshot) plus a draggable cockpit panel in the Web GUI - no Playwright, no API key.",
+    "description": "给 agent 一双会开车的手：零依赖 CDP 浏览器操控（17 个 pilot_* 工具覆盖导航、快照与 diff、按 ref 点击/填表/按键、等待与断言、JS/截图/下载/上传、打开与关闭）+ Web GUI 可拖拽驾驶舱面板；自动探测 Windows 上的 Edge 与 Chrome，无需 Playwright、无需 API key。",
+    "descriptionEn": "Give your agent hands: zero-dependency CDP browser control (17 pilot_* tools covering navigation, snapshots/diffs, ref-driven clicks/forms/keys, waits/asserts, JS/screenshots/download/upload and open/close) plus a draggable cockpit panel in the Web GUI; it discovers installed Edge and Chrome on Windows. No Playwright, no API key.",
     "repo": "https://github.com/guo6x/dsh-pilot",
     "category": "tools",
     "subcategory": "browser"
