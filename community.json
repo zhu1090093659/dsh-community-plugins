@@ -2076,6 +2076,17 @@
     "subcategory": "render"
   },
   {
+    "id": "dsh-palate",
+    "name": "Palate 品味训练",
+    "nameEn": "Palate Design Taste",
+    "author": "guo6x",
+    "description": "会长大的设计评审品味库：13 个本地 palate_* 工具覆盖设计评审、视觉训练与参考包；只有 intake/decide 训练通道需要显式确认，palate_add/learn/seed/feedback 直接写库，所有记录随时可审计；Apple / X 参考包可选装，零运行时依赖。",
+    "descriptionEn": "A growing, auditable design-review palate for DSH: 13 local palate_* tools covering design review, visual training and reference packs. Only the intake/decide training path is confirmation-gated; palate_add/learn/seed/feedback write directly, and every record stays auditable. Apple/X reference packs are opt-in; zero runtime dependencies.",
+    "repo": "https://github.com/guo6x/dsh-palate",
+    "category": "knowledge",
+    "subcategory": "qa"
+  },
+  {
     "id": "dsh-paper-doc-adapter",
     "name": "试卷结构核对",
     "nameEn": "Exam Paper Structure Check",
