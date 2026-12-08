@@ -3721,5 +3721,18 @@
     "repo": "https://github.com/wang-bool/travel-story-dsh",
     "category": "agent",
     "subcategory": "preset"
+  },
+  {
+    "id": "dshq",
+    "name": "DSHQ 插件质量门禁",
+    "nameEn": "DSHQ",
+    "author": "Seramys",
+    "description": "DSH 插件的质量门禁与认证：在独立进程里真实加载/卸载，检查 effect 泄漏、生命周期、HMR 残留和跨版本矩阵，产出质量分、徽章与 CI 退出码。能启动 ≠ 能卸载。",
+    "descriptionEn": "Quality gates and certification for DSH plugins: real load/unload in a separate process, effect leaks, lifecycle, HMR residue, a cross-version matrix, a score, a badge and a CI exit code. It boots ≠ it unloads cleanly.",
+    "repo": "https://github.com/Seramys/dshq",
+    "npm": "@dshq/dsh-plugin",
+    "version": "0.1.4",
+    "category": "tools",
+    "subcategory": "qa"
   }
 ]
