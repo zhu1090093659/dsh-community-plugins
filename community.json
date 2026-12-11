@@ -3154,6 +3154,19 @@
     "subcategory": "chat"
   },
   {
+    "id": "dsh-subs",
+    "name": "视频字幕",
+    "nameEn": "Video Subtitles",
+    "author": "sdwy4414",
+    "description": "把一个视频变成带字幕的成品：有内嵌字幕轨就直接抽，没有就用本地 Whisper 转写，画面烧死的字幕走 OCR，三路自动降级；转写按语音区间分块解码、按词和时间轴断句，漏掉的长段就地重转；翻译按输出 token 预算切批、整批被拒时自动对半拆，可直连也可在真实会话里跑（侧栏能看见用的模型）；最后压软字幕或按画面高度自适应的硬字幕。整条链路在本机跑，只有文字进模型，画面和音频不出本机。支持 B 站下载（登录态与匿名各探一次取更清晰的），也带一个按 VAD 当基准的漏词审计。",
+    "descriptionEn": "Turns a video into a finished subtitled file: an embedded text track is taken as is, otherwise local Whisper transcribes the audio, and burned-in text goes through OCR — the three sources degrade into each other automatically. Transcription decodes per VAD block, breaks cues on word timings, and re-transcribes passages Whisper swallowed; translation batches by output-token budget, halves a refused batch automatically, and can run either directly or inside a real session so the sidebar shows which model was used; export muxes a soft track or burns a hard one with the font size scaled to the frame height. Everything runs locally — only text reaches the model, frames and audio never leave the machine. Bilibili downloads negotiate login versus guest formats and keep the better one, and a VAD-based audit reports which speech the subtitles missed.",
+    "repo": "https://github.com/sdwy4414/dsh-subs",
+    "npm": "dsh-subs",
+    "version": "0.1.11",
+    "category": "tools",
+    "subcategory": "model"
+  },
+  {
     "id": "dsh-t3-inbox",
     "name": "收件箱侧边栏 (dsh-t3-inbox)",
     "nameEn": "Inbox Sidebar (dsh-t3-inbox)",
