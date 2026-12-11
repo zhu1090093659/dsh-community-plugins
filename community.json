@@ -1510,6 +1510,19 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-later",
+    "name": "定时发送 Later",
+    "nameEn": "Later",
+    "author": "WuJiaoJue",
+    "description": "给 DSH 加上定时发送：输入一句话，到点自动以你的身份送出，关掉网页也准时触发。支持定时发送、定时提醒与延迟发送，到期后可暂停、恢复或取消。",
+    "descriptionEn": "Scheduled sending for DSH: type one line and it is delivered as you at the appointed time, even with the page closed. Covers scheduled sends, reminders and delayed sends, with pause, resume and cancel after creation.",
+    "repo": "https://github.com/dsh-plugin-collection/dsh-later",
+    "npm": "dsh-later",
+    "version": "1.15.1",
+    "category": "utility",
+    "subcategory": "notify"
+  },
+  {
     "id": "dsh-lawcite-adapter",
     "name": "法条引用核对",
     "nameEn": "Legal Citation Check",
