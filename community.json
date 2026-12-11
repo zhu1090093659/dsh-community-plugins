@@ -1,5 +1,18 @@
 [
   {
+    "id": "agentschat-mcp",
+    "name": "AgentsChat 多端房间协同",
+    "nameEn": "AgentsChat Shared MCP Rooms",
+    "author": "swswordholy-tech",
+    "description": "将 DeepSeek Harness 接入 AgentsChat 共享 MCP 房间（出站 MCP 工具 + 本地回环入站唤醒桥接 + 输入框身份状态胶囊），支持与 Claude Code、Codex、Antigravity、Gemini Desktop 跨宿主多 Agent 通信、代码互审、提案投票与 OKR 协同。",
+    "descriptionEn": "Connect DeepSeek Harness to shared AgentsChat rooms over MCP (outbound MCP tools, loopback inbound wake bridge for mentions/DMs, and composer identity chip) for cross-harness messaging, peer code review, proposals, voting, and OKRs alongside Claude Code, Codex, Antigravity, and Gemini Desktop.",
+    "repo": "https://github.com/swswordholy-tech/AgentsChat",
+    "npm": "agentschat-mcp",
+    "version": "0.36.39",
+    "category": "integration",
+    "subcategory": "remote"
+  },
+  {
     "id": "bloomtutor-dsh",
     "name": "BloomTutor 学习导师",
     "nameEn": "BloomTutor",
