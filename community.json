@@ -3660,6 +3660,19 @@
     "subcategory": "dev"
   },
   {
+    "id": "oxrail-dsh",
+    "name": "Oxrail 浏览器控制",
+    "nameEn": "Oxrail Browser Control",
+    "author": "regrevia",
+    "description": "把 Oxrail 接进 DSH：四十个浏览器工具装完即用，agent 能开标签、读页面、点与填、存图，用的都是你已登录的 Chrome。安装即带 MCP 连接，不用另配命令。",
+    "descriptionEn": "Oxrail wired into DSH: forty browser tools ready on install, so the agent can open tabs, read pages, click and type, and save images in the Chrome you are already signed in to. The MCP connection ships with the package; there is no command to configure.",
+    "repo": "https://github.com/regrevia/Oxrail",
+    "npm": "oxrail-dsh",
+    "version": "0.2.9",
+    "category": "tools",
+    "subcategory": "browser"
+  },
+  {
     "id": "rss-pal-dsh",
     "name": "RSS Pal",
     "nameEn": "RSS Pal",
