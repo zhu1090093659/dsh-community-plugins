@@ -3660,6 +3660,17 @@
     "subcategory": "dev"
   },
   {
+    "id": "hush-input",
+    "name": "Hush 轻声输入",
+    "nameEn": "Hush Input",
+    "author": "weijiafu14",
+    "description": "开放式办公室轻声/气声实时语音输入与就地 Agentic 改稿插件：基于 Apple Silicon 本地 MLX (Qwen3-ASR-1.7B-4bit) 与 1.5–5.5 kHz 高频 VAD，按住右 Option 流式听写上屏（原生波形条与 CSS Highlight 灰字预览），按住期间再按住 Shift 用自然口语携带无调拼音线索旁路调用当前会话大模型（purpose: ephemeral，复用完整上下文与 KV Cache、不污染聊天记录）原地改稿并支持一键撤销；首次启用自动初始化独立 Python 环境与模型，录音全程本地处理不落盘。",
+    "descriptionEn": "Quiet open-office streaming voice input and live context-aware Agentic editing for DeepSeek Harness: runs local Apple Silicon MLX (Qwen3-ASR-1.7B-4bit) with a 1.5–5.5 kHz high-band whisper VAD and vocal-tract roll-off gate. Hold Right Option for native waveform + CSS Highlight streaming dictation; hold Shift while holding Option to speak natural edits routed via purpose: ephemeral to your current session LLM with full context, toneless pinyin clues, KV/Prompt Cache reuse, zero chat-log pollution, and one-click Undo. Auto-bootstraps ~/.hush-input/venv on first run with 100% local audio.",
+    "repo": "https://github.com/weijiafu14/hush-input",
+    "category": "ui",
+    "subcategory": "chat"
+  },
+  {
     "id": "rss-pal-dsh",
     "name": "RSS Pal",
     "nameEn": "RSS Pal",
