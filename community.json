@@ -3721,5 +3721,18 @@
     "repo": "https://github.com/wang-bool/travel-story-dsh",
     "category": "agent",
     "subcategory": "preset"
+  },
+  {
+    "id": "dsh-gui-forkgo",
+    "name": "GUI 图形层",
+    "nameEn": "GUI Layer",
+    "author": "赢容",
+    "description": "DSH 的图形层 —— 让 AI 直接操控整台 Windows 机器：看屏幕、点击、输入、快捷键、窗口与进程、文件、注册表、命令、剪贴板、虚拟桌面、独立子会话。8 个工具 + 一份教 AI 按顺序用它们的技能。仅支持 Windows，依赖 uv/uvx 首次启动拉取 Python 3.12–3.14 与 pywin32、comtypes；会执行 PowerShell 命令、写注册表 Run 启动项、结束进程、接管鼠标键盘。",
+    "descriptionEn": "Gives DeepSeek Harness eyes and hands on a Windows desktop: eight MCP tools cover screen capture, mouse and keyboard input, window and process control, files, the registry, PowerShell, the clipboard, virtual desktops and an isolated child session, plus a skill that teaches the model the order to call them in. Windows only: it needs uv/uvx, which fetch Python 3.12-3.14 plus pywin32 and comtypes on first launch. It runs PowerShell commands, writes registry Run keys, kills processes and takes over the mouse and keyboard.",
+    "repo": "https://github.com/forkgo430/dsh-gui-forkgo",
+    "npm": "dsh-gui-forkgo",
+    "version": "1.3.7",
+    "category": "tools",
+    "subcategory": "api"
   }
 ]
