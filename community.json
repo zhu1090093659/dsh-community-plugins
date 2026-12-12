@@ -3660,6 +3660,19 @@
     "subcategory": "dev"
   },
   {
+    "id": "oxrail",
+    "name": "Oxrail",
+    "nameEn": "Oxrail",
+    "author": "regrevia",
+    "description": "让 agent 用你已登录的 Chrome：开一个标签、按字符预算读页面、按读出来的编号点击。只驱动它自己开的标签，登录态不用重新走一遍。",
+    "descriptionEn": "Let the agent use the Chrome you are already signed in to: open a tab, read the page under a character budget, and click by the number the read printed. It only drives tabs it opened itself, so your sign-ins are never replayed.",
+    "repo": "https://github.com/regrevia/Oxrail",
+    "npm": "oxrail",
+    "version": "0.1.0-alpha.14",
+    "category": "tools",
+    "subcategory": "browser"
+  },
+  {
     "id": "rss-pal-dsh",
     "name": "RSS Pal",
     "nameEn": "RSS Pal",
