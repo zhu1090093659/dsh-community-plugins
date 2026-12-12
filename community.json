@@ -3128,6 +3128,17 @@
     "subcategory": "qa"
   },
   {
+    "id": "dsh-stock-terminal",
+    "name": "股市行情终端",
+    "nameEn": "Stock Terminal",
+    "author": "linhut",
+    "description": "把 DSH Web GUI 换成 Trading Terminal 风格：顶部行情跑马灯、自选与持仓盈亏、指数状态栏，点跑马灯弹出个股日 K 图（蜡烛 / 均线 / 成交量）。行情聚合腾讯与新浪兜底、Binance、Yahoo、Frankfurter 五路数据源，覆盖 A 股 / 港股 / 美股 / 指数 / 加密 / 外汇，内置按源熔断与本地词典，偏好与自选只存本机。",
+    "descriptionEn": "Turns the DSH Web GUI into a Trading Terminal: a scrolling quote tape along the top, watchlist and portfolio P&L, an index status bar, and a daily K-line chart (candles, moving averages, volume) opened from the tape. Quotes aggregate Tencent with Sina fallback, Binance, Yahoo and Frankfurter across A-shares, Hong Kong, US, indices, crypto and FX, with per-source circuit breakers and a local symbol dictionary; preferences and watchlists stay on your machine.",
+    "repo": "https://github.com/linhut/dsh-stock-terminal",
+    "category": "ui",
+    "subcategory": "render"
+  },
+  {
     "id": "dsh-store-replenish",
     "name": "门店补货计算",
     "nameEn": "Store Replenishment",
