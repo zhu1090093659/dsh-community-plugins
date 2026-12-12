@@ -2599,6 +2599,18 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-regrevia",
+    "name": "四件套一次装",
+    "nameEn": "regrevia Bundle",
+    "author": "regrevia",
+    "description": "一条命令装齐四个插件：envoy-dsh 让 agent 读得了视频、PDF 和打不开的网页，oxrail-dsh 让它在你自己已登录的 Chrome 里点，dsh-unlag 让改插件不用重启宿主，dsh-inner-browser-use 补上页面结构读取。每个都能单独装，这个包只是把它们绑成一次安装。",
+    "descriptionEn": "Four plugins in one install: envoy-dsh lets the agent read video, PDFs and pages that will not load; oxrail-dsh lets it click inside the Chrome you are already signed in to; dsh-unlag reloads plugin code without restarting the host; dsh-inner-browser-use adds page-structure reading. Each installs alone; this package binds them into one install.",
+    "repo": "https://github.com/regrevia/dsh-regrevia",
+    "npm": "dsh-regrevia",
+    "version": "0.1.9",
+    "category": "utility"
+  },
+  {
     "id": "dsh-repair-order-qc",
     "name": "维修工单核对",
     "nameEn": "Repair Order Settlement Check",
