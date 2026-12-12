@@ -3371,6 +3371,19 @@
     "subcategory": "qa"
   },
   {
+    "id": "dsh-unlag",
+    "name": "不卡顿热重载",
+    "nameEn": "unlag Hot Reload",
+    "author": "regrevia",
+    "description": "改插件代码不用重启宿主：保存就热替换，会话和上下文都留着。长期跑着的 harness 不再因为一次改动断掉重来。",
+    "descriptionEn": "Change plugin code without restarting the host: save, and the new code takes over while sessions and context stay put. A long-running harness stops paying a restart for every edit.",
+    "repo": "https://github.com/regrevia/dsh-unlag",
+    "npm": "dsh-unlag",
+    "version": "1.17.19",
+    "category": "tools",
+    "subcategory": "dev"
+  },
+  {
     "id": "dsh-url-router",
     "name": "地址栏深链",
     "nameEn": "URL Router",
