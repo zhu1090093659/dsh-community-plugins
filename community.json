@@ -2984,7 +2984,7 @@
     "descriptionEn": "Local, auditable long-term memory with query-aware recall and a review gate for untrusted writes. Also ships hold-to-talk voice (offline streaming ASR, live text, screenshot attached, barge-in) and a desktop-pet bridge.",
     "repo": "https://github.com/z9134/dsh-sixlayer-memory",
     "npm": "dsh-sixlayer-memory",
-    "version": "2.19.0",
+    "version": "2.20.0",
     "category": "knowledge",
     "subcategory": "memory"
   },
