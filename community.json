@@ -1252,6 +1252,19 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-gongwen-skill",
+    "name": "公文全流程处理专家",
+    "nameEn": "Official Document Toolkit",
+    "author": "linhut",
+    "description": "按 GB/T 9704 处理中文公文的 .docx 全流程：27 类文种模板生成、Markdown 草稿转公文、逐项格式检查与修复、Word 原生修订加批注的内容优化，以及版头/版记/页码注入，共 32 个 CLI 命令，支持在系统设置里配置页边距、行距、字体与发文机关信息。安装后注册 gongwen 工具和 gongwen-expert Agent 预设（该预设默认启用联网检索工具），由 agent 以 python -m gongwen 调用，需宿主机 Python 3.10+ 与 requirements.txt 中的依赖（python-docx 等）。模板生成、格式检查与修复、修订批注、版头版记页码注入均在本机离线完成，不建数据库。以下功能会联网：policy-search 检索政策库，check-update 查询 PyPI/GitHub 上的新版本，font install 下载字体包，doctor 默认做网络诊断（--offline 可跳过）；配置 GONGWEN_LLM_API 后，optimize-content 的事实核查、自动优化建议和风格增强会把待处理的文档段落发送到所配置的 LLM 接口，不配置则使用本地规则或跳过。",
+    "descriptionEn": "A full GB/T 9704 workflow for Chinese official documents in .docx: generate blank templates for 27 document types, turn Markdown drafts into formatted documents, check and repair formatting item by item, revise content with native tracked changes and comments, and inject the letterhead, footer block and page numbers - 32 CLI commands, with page margins, line spacing, fonts and issuing-office details configured in Settings. Once installed it registers the gongwen tool and the gongwen-expert agent preset (that preset enables the web tools by default). Agents call it as python -m gongwen, so the host needs Python 3.10+ plus the dependencies in requirements.txt (python-docx and others). Template generation, format check and repair, tracked revisions and comments, and letterhead/footer/page-number injection run offline on the local machine, with no database. These features open network connections: policy-search queries policy libraries, check-update looks up new versions on PyPI/GitHub, font install downloads the font package, and doctor runs network diagnostics by default (skip with --offline). When GONGWEN_LLM_API is configured, the fact-checking, automatic rewrite suggestions and style enhancement inside optimize-content send the document passages being processed to that configured LLM endpoint; without it, local rules are used or the step is skipped.",
+    "repo": "https://github.com/linhut/gongwen-skill",
+    "npm": "gongwen-skill",
+    "version": "2.36.0",
+    "category": "tools",
+    "subcategory": "dev"
+  },
+  {
     "id": "dsh-gongwen-word-check",
     "name": "公文格式核对",
     "nameEn": "Official Document Format Check",
@@ -2902,11 +2915,11 @@
     "name": "会话浮窗",
     "nameEn": "Session Overlay",
     "author": "Wingless325",
-    "description": "仅支持 Windows 版 DeepSeek Harness 桌面端。最小化时显示进度条，展开可查看思考、工具调用和待授权请求，并直接发消息。本机缺少可用的 Electron 时，首次运行会下载约 150 MB（解压约 350 MB），也可复用已有运行时。",
+    "description": "仅支持 Windows 版 DeepSeek Harness 桌面端（DSH >=0.3.0-rc.1，Node >=24.22.3）。最小化时显示进度条，展开可查看思考、工具调用和待授权请求，并直接发消息。本机缺少可用的 Electron 时，首次运行会下载约 150 MB（解压约 350 MB），也可复用已有运行时。",
     "descriptionEn": "Requires DeepSeek Harness Desktop on Windows. A progress bar appears when DSH is minimized. Expand it to view reasoning, tool calls and pending approvals or to send a message. The first run downloads approximately 150 MB (about 350 MB unpacked) and reuses an existing runtime when available if a compatible Electron runtime is unavailable.",
     "repo": "https://github.com/Wingless325/dsh-session-overlay",
     "npm": "dsh-session-overlay",
-    "version": "0.1.12",
+    "version": "0.1.19",
     "category": "ui",
     "subcategory": "panel"
   },
@@ -2963,6 +2976,19 @@
     "subcategory": "panel"
   },
   {
+    "id": "dsh-silkline",
+    "name": "丝鸢 Silkline 移动远程控制",
+    "nameEn": "DSH Silkline",
+    "author": "yangdw2024",
+    "description": "面向 DSH 的移动端 PWA 与 IM 远程控制插件：支持桌面与手机双端并发审批与提问竞速、Fetch SSE + AES-256-GCM 端到端加密传输、工作区只读 Git Diff 审阅、远程会话/模型/权限切换，支持 Bark、Telegram Bot、飞书（需配置 Token/签名验签）及企业微信单向 Markdown 推送；可选依赖 git、cloudflared 或 tailscale。",
+    "descriptionEn": "Mobile PWA and IM remote control for DSH: concurrent desktop/mobile approval and question race, AES-256-GCM E2EE v2 over Fetch SSE, read-only workspace git diff review, remote session/model/permission switching, plus Bark, Telegram Bot, signed Feishu cards, and one-way WeCom Markdown push; optional git, cloudflared, or tailscale CLI.",
+    "repo": "https://github.com/yangdw2024/dsh-silkline",
+    "npm": "dsh-silkline",
+    "version": "0.3.3",
+    "category": "integration",
+    "subcategory": "remote"
+  },
+  {
     "id": "dsh-site-log-check",
     "name": "监理日志核对",
     "nameEn": "Supervision Log Check",
@@ -2980,11 +3006,11 @@
     "name": "六层记忆底座",
     "nameEn": "Six-layer Memory",
     "author": "z9134",
-    "description": "会先审后记、带哈希链的本地记忆：每轮按你的话自动召回，写入先过闸门待审，凭证级内容永不外显。另带按住说话（本地流式识别、边说边出字、自动带屏幕截图、开口即打断）与桌宠联动——数据不出本机。",
-    "descriptionEn": "Local, auditable long-term memory with query-aware recall and a review gate for untrusted writes. Also ships hold-to-talk voice (offline streaming ASR, live text, screenshot attached, barge-in) and a desktop-pet bridge.",
+    "description": "会先审后记、带哈希链的本地记忆：每轮按你的话自动召回，写入先过闸门待审，凭证级内容不进检索。另带按住说话（本地流式识别，可选 SenseVoice 终稿重解、截图、开口即打断）与桌宠联动。记忆数据存本机；可选联网通道：云端 ASR 会上传录音到 api.deepseek.com，mem_setup 从 hf-mirror.com 下载模型（SHA-256 校验），以及 SMTP/飞书/QQ 通知；语音/截图/热键仅 Windows。",
+    "descriptionEn": "Local, auditable long-term memory with query-aware recall and a review gate for untrusted writes; credentials never enter recall. Ships hold-to-talk voice (offline streaming ASR, optional SenseVoice final pass, screenshots, barge-in) and a desktop-pet bridge. Memory stays on disk; opt-in network paths: cloud ASR uploads audio to api.deepseek.com, mem_setup downloads models from hf-mirror.com (SHA-256 checked), plus SMTP/Feishu/QQ notifications. Voice/screenshot/hotkey are Windows-only.",
     "repo": "https://github.com/z9134/dsh-sixlayer-memory",
     "npm": "dsh-sixlayer-memory",
-    "version": "2.20.1",
+    "version": "2.21.0",
     "category": "knowledge",
     "subcategory": "memory"
   },
@@ -3608,6 +3634,19 @@
     "version": "1.11.1"
   },
   {
+    "id": "gaussian-dsh-plugin",
+    "name": "Gaussian 16 计算化学助手",
+    "nameEn": "Gaussian 16 DSH Plugin",
+    "author": "yangdw2024",
+    "description": "跨平台 Gaussian 16 量化计算插件：支持 SMILES 转 3D（RDKit）、输入生成、预检与人工审批闭环提交、日志解析、gp doctor 环境诊断及 Multiwfn/VMD 后处理。需自备 Python 3.10+ 依赖（pip install -r requirements.txt）与合法安装的 Gaussian 16 / Multiwfn 3.8 / VMD。",
+    "descriptionEn": "Cross-platform DSH plugin for Gaussian 16: SMILES-to-3D (RDKit), input generation, preflight/approval-gated submission, log parsing, gp doctor diagnostics, and Multiwfn/VMD post-processing. Requires local Python 3.10+ deps (pip install -r requirements.txt) and user-licensed Gaussian 16 / Multiwfn 3.8 / VMD.",
+    "repo": "https://github.com/yangdw2024/gaussian-dsh-plugin",
+    "npm": "@yangdw2024/gp",
+    "version": "0.9.3",
+    "category": "tools",
+    "subcategory": "dev"
+  },
+  {
     "id": "hpc-quantchem-workflow",
     "name": "SSH 超算量化与光电工作流",
     "nameEn": "HPC QuantChem Workflow",
@@ -3681,7 +3720,7 @@
     "descriptionEn": "Groups the sessions that hand off to each other into one chain in the DSH sidebar: chain detection from the handoff prompt, per-session numbering, in-place rename, search with drag and multi-select re-chaining, pinning and archiving, and a per-session context and request readout. Each chain shows only its 5 most recent sessions by default (configurable 0-50; 0 shows all) and folds the older ones into a single clickable row - folding is not archiving. Auto-handoff, voice announcements and workspace folding are off by default and must be enabled in settings; numbering rewrites existing session titles, asks for confirmation the first time, and is not reverted by uninstalling the plugin - the panel has a restore-all-original-titles action.",
     "repo": "https://github.com/HildebrandYu/dsh-session-chains",
     "npm": "session-chains",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "category": "tools",
     "subcategory": "context"
   },
@@ -3721,5 +3760,18 @@
     "repo": "https://github.com/wang-bool/travel-story-dsh",
     "category": "agent",
     "subcategory": "preset"
+  },
+  {
+    "id": "wbot-lab",
+    "name": "W-BOT Lab 聊天情报工作台",
+    "nameEn": "W-BOT Lab Chat Intelligence",
+    "author": "yangdw2024",
+    "description": "面向 DSH 的聊天情报分析技能包：安装后自动注册 wbot-chat-intel 技能；配合本机 Python 3.10+ 手动配置可运行本地工作台与 26 工具 stdio MCP 服务，支持官方导出（CSV/JSON/TXT/HTML、Telegram/Discord/Slack/GitHub/Markdown）及带 SSRF 防护的 Web/RSS 抓取、混合语义检索与 Bug/待办看板（不含微信进程内存读密钥模块）。",
+    "descriptionEn": "Chat intelligence skill bundle for DSH: registers the wbot-chat-intel skill; pairs with manually configured local Python 3.10+ to run the workbench and 26-tool stdio MCP server over official exports (CSV/JSON/TXT/HTML, Telegram/Discord/Slack/GitHub/Markdown) and SSRF-guarded Web/RSS feeds, hybrid semantic search, and Bug/TODO kanban (no process-memory key extraction bundled).",
+    "repo": "https://github.com/yangdw2024/wbot-lab",
+    "npm": "@yangdw2024/wbot-lab",
+    "version": "1.2.0",
+    "category": "knowledge",
+    "subcategory": "qa"
   }
 ]
