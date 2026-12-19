@@ -677,6 +677,19 @@
     "subcategory": "dev"
   },
   {
+    "id": "dsh-codex-style",
+    "name": "Codex Style 外观工作室",
+    "nameEn": "Codex Style Appearance Studio",
+    "author": "ziyingzhishang",
+    "description": "为 DeepSeek Harness 提供 Codex 风格主题与外观设置：8 套浅深双生色板、图标侧栏、自定义侧栏 Logo，以及字体、字号、内容宽度和对比度的实时调节。",
+    "descriptionEn": "Codex-style theme and appearance settings for DeepSeek Harness: eight paired light/dark palettes, an icon rail, a custom sidebar logo, and live controls for fonts, sizes, content width, and contrast.",
+    "repo": "https://github.com/ziyingzhishang/dsh-codex-style",
+    "npm": "@ziyingzhishang/dsh-codex-style",
+    "version": "1.15.9",
+    "category": "ui",
+    "subcategory": "render"
+  },
+  {
     "id": "dsh-completion-guard",
     "name": "完成守卫",
     "nameEn": "Completion Guard",
