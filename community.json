@@ -1,5 +1,18 @@
 [
   {
+    "id": "agentschat-mcp",
+    "name": "AgentsChat 多端房间协同",
+    "nameEn": "AgentsChat Shared MCP Rooms",
+    "author": "swswordholy-tech",
+    "description": "将 DeepSeek Harness 接入 AgentsChat 共享 MCP 房间（需 DSH >=0.2.2-rc.1 <0.4.0-0、Node >=22）：挂载出站 MCP 工具、经 DSH 鉴权路由与输入框身份胶囊实现跨宿主多 Agent 通信、代码互审、提案投票与 OKR 协同。需连接外部云服务 agents-chat.com，在 ~/.agentschat/ 保存访问令牌、会话绑定与本地密钥；启用时会常驻后台 WebSocket 进程接收提及/私信，并自动唤醒绑定会话向其注入或插队（steer/followup）指令。",
+    "descriptionEn": "Connect DeepSeek Harness to shared AgentsChat MCP rooms (requires DSH >=0.2.2-rc.1 <0.4.0-0, Node >=22): mounts outbound MCP tools, authenticated DSH identity routes, and a composer identity chip for cross-harness agent messaging, peer code review, proposals, voting, and OKRs. Connects to the external cloud service agents-chat.com and stores tokens, session bindings, and a local secret under ~/.agentschat/; runs a persistent background WebSocket daemon for mentions/DMs that automatically wakes bound sessions and queues or steers instructions into them.",
+    "repo": "https://github.com/swswordholy-tech/AgentsChat",
+    "npm": "agentschat-mcp",
+    "version": "0.36.41",
+    "category": "integration",
+    "subcategory": "remote"
+  },
+  {
     "id": "bloomtutor-dsh",
     "name": "BloomTutor 学习导师",
     "nameEn": "BloomTutor",
@@ -1974,6 +1987,17 @@
     "subcategory": "net"
   },
   {
+    "id": "dsh-next-hint",
+    "name": "下一句建议",
+    "nameEn": "Next Hint",
+    "author": "xiaoshenming",
+    "description": "回合结束后在空的输入框里以灰字推荐下一句（最多三条候选）：文字流式浮出，Tab 把当前一条填入草稿、绝不自动发送，Esc 收起，Alt+↑/↓ 切换候选。",
+    "descriptionEn": "Suggests up to three next messages as ghost text in the empty composer after a turn settles: text streams in, Tab inserts the shown candidate into the draft without sending, Esc dismisses it, Alt+Up/Down cycles candidates.",
+    "repo": "https://github.com/xiaoshenming/dsh-next-hint",
+    "category": "ui",
+    "subcategory": "chat"
+  },
+  {
     "id": "dsh-notebook-capture",
     "name": "Notebook 复现采集",
     "nameEn": "Notebook Capture",
@@ -2148,6 +2172,19 @@
     "repo": "https://github.com/PerryLink/dsh-paper-doc-adapter",
     "npm": "dsh-paper-doc-adapter",
     "version": "0.2.13",
+    "category": "tools",
+    "subcategory": "api"
+  },
+  {
+    "id": "dsh-parallel-web-search",
+    "name": "Parallel 网页搜索与读取",
+    "nameEn": "Parallel Web Search and Fetch",
+    "author": "Parallel Web",
+    "description": "用 Parallel 搜索网页、读取公开网页和 PDF，无需 API 密钥即可在限额内使用。安装后保留现有设置，可分别为 web_search 和 web_fetch 选择 Parallel。即使选用其他服务，Web 和桌面端仍可按需加载 Parallel MCP 工具。调用 Parallel 时会发送查询、网址或任务内容，请勿提交敏感信息。原生搜索和读取请求还会携带同一插件实例随机生成的会话标识。深度研究和定期监控需通过 OAuth 登录或设置 PARALLEL_API_KEY。使用账号后，普通搜索和网页读取也可能收费。退出登录或卸载插件后，监控仍会运行，请先取消不再需要的监控。若已为搜索或网页读取选择 Parallel，请在卸载前切回原服务并保存，以免卸载后该功能不可用。仅支持 DSH 0.3.0-rc.2 和 0.3.0-rc.3。",
+    "descriptionEn": "Search the web and read public pages and PDFs with Parallel. No API key is needed within free usage limits. Installation keeps your current providers. You can select Parallel separately for web_search and web_fetch. Parallel MCP tools remain available on demand in Web and Desktop even if you select other providers. Calls to Parallel send queries, URLs or task inputs. Keep sensitive data out. Native search and fetch requests share a random session ID generated per plugin instance. Deep research and recurring monitors require OAuth or PARALLEL_API_KEY. With OAuth or an API key, even searches and page fetches may incur charges. Monitors keep running after sign-out or uninstall, so cancel unwanted monitors first. If you selected Parallel for search or fetch, switch back and save before uninstalling so those tools keep working. Supports DSH 0.3.0-rc.2 and 0.3.0-rc.3 only.",
+    "repo": "https://github.com/parallel-web/parallel-npm-packages/tree/main/packages/dsh-web-search",
+    "npm": "@parallel-web/dsh-web-search",
+    "version": "0.1.0",
     "category": "tools",
     "subcategory": "api"
   },
@@ -2919,7 +2956,7 @@
     "descriptionEn": "Requires DeepSeek Harness Desktop on Windows. A progress bar appears when DSH is minimized. Expand it to view reasoning, tool calls and pending approvals or to send a message. The first run downloads approximately 150 MB (about 350 MB unpacked) and reuses an existing runtime when available if a compatible Electron runtime is unavailable.",
     "repo": "https://github.com/Wingless325/dsh-session-overlay",
     "npm": "dsh-session-overlay",
-    "version": "0.1.19",
+    "version": "0.1.21",
     "category": "ui",
     "subcategory": "panel"
   },
@@ -3006,11 +3043,11 @@
     "name": "六层记忆底座",
     "nameEn": "Six-layer Memory",
     "author": "z9134",
-    "description": "会先审后记、带哈希链的本地记忆：每轮按你的话自动召回，写入先过闸门待审，凭证级内容不进检索。另带按住说话（本地流式识别，可选 SenseVoice 终稿重解、截图、开口即打断）与桌宠联动。记忆数据存本机；可选联网通道：云端 ASR 会上传录音到 api.deepseek.com，mem_setup 从 hf-mirror.com 下载模型（SHA-256 校验），以及 SMTP/飞书/QQ 通知；语音/截图/热键仅 Windows。",
-    "descriptionEn": "Local, auditable long-term memory with query-aware recall and a review gate for untrusted writes; credentials never enter recall. Ships hold-to-talk voice (offline streaming ASR, optional SenseVoice final pass, screenshots, barge-in) and a desktop-pet bridge. Memory stays on disk; opt-in network paths: cloud ASR uploads audio to api.deepseek.com, mem_setup downloads models from hf-mirror.com (SHA-256 checked), plus SMTP/Feishu/QQ notifications. Voice/screenshot/hotkey are Windows-only.",
+    "description": "会先审后记、带哈希链的本地记忆：每轮按你的话自动召回，写入先过闸门待审，凭证级内容不进检索。另带按住说话（本地流式识别，可选 SenseVoice 终稿重解、截图、开口即打断）与桌宠联动。记忆数据存本机；会联网的通道：云端 ASR 会上传录音到 api.deepseek.com（需切到 asr 并配 key）、mem_setup 从 hf-mirror.com 下载模型（SHA-256 校验）、内置零件安装器访问 GitHub/npm 并调用 dsh plugin add/remove 改写 profile、SMTP/飞书通知、双向的 QQ 机器人桥、以及默认开启的 edge-tts 在线语音回复（语音提问后把回复文本发往微软 Edge TTS，可在面板关闭）。语音/截图/热键仅 Windows。",
+    "descriptionEn": "Local, auditable long-term memory with query-aware recall and a review gate for untrusted writes; credentials never enter recall. Ships hold-to-talk voice (offline streaming ASR, optional SenseVoice final pass, screenshots, barge-in) and a desktop-pet bridge. Memory stays on disk; network paths: cloud ASR uploads audio to api.deepseek.com (opt-in via asr + key), mem_setup downloads models from hf-mirror.com (SHA-256 checked), the built-in parts installer reaches GitHub/npm and runs dsh plugin add/remove to edit the profile, SMTP/Feishu notifications, a two-way QQ bot bridge, and edge-tts online spoken replies (on by default after a voice question; can be turned off in the panel). Voice/screenshot/hotkey are Windows-only.",
     "repo": "https://github.com/z9134/dsh-sixlayer-memory",
     "npm": "dsh-sixlayer-memory",
-    "version": "2.21.0",
+    "version": "2.21.1",
     "category": "knowledge",
     "subcategory": "memory"
   },
