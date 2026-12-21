@@ -3000,6 +3000,17 @@
     "subcategory": "access"
   },
   {
+    "id": "dsh-shipcheck",
+    "name": "Shipcheck 交付验收",
+    "nameEn": "Shipcheck Release Check",
+    "author": "guo6x",
+    "description": "交付前先拿证据的前端验收插件：5 个 shipcheck_* 工具覆盖单页检查、1-20 路由验收矩阵、有界用户流程、命名基线与历史；用真实浏览器保存截图、结构化基线和可复现的 JSON 报告，不修改被测项目，也不替你忽略失败项。前置条件：需先在同一 DSH profile 安装 github:guo6x/dsh-pilot（勿用 npm 同名包 dsh-pilot，其为另一作者的不兼容包），宿主机需 Node >= 22 并装有 Edge/Chrome；未预装 dsh-pilot 时除 shipcheck_history 外的 4 个工具与面板运行操作均会报错。Web 面板接口仅限本机回环同源访问。",
+    "descriptionEn": "Evidence-first frontend release checks for DSH: five shipcheck_* tools cover single-page checks, a 1-20 route acceptance matrix, bounded user flows, named baselines and history; a real browser saves screenshots, structural baselines and reproducible JSON reports. It never edits the inspected project and never dismisses a failure for you. Prerequisites: install github:guo6x/dsh-pilot in the same DSH profile first (the npm package named dsh-pilot is an incompatible package from another author), with Node >= 22 and a local Edge/Chrome browser on the DSH host; without dsh-pilot only shipcheck_history works and the other four tools and panel run actions fail. The Web panel API serves loopback same-origin requests only.",
+    "repo": "https://github.com/guo6x/dsh-shipcheck",
+    "category": "tools",
+    "subcategory": "dev"
+  },
+  {
     "id": "dsh-sidebar-suite",
     "name": "侧栏布局套件",
     "nameEn": "Sidebar Suite",
@@ -3043,11 +3054,11 @@
     "name": "六层记忆底座",
     "nameEn": "Six-layer Memory",
     "author": "z9134",
-    "description": "会先审后记、带哈希链的本地记忆：每轮按你的话自动召回，写入先过闸门待审，凭证级内容不进检索。另带按住说话（本地流式识别，可选 SenseVoice 终稿重解、截图、开口即打断）与桌宠联动。记忆数据存本机；会联网的通道：云端 ASR 会上传录音到 api.deepseek.com（需切到 asr 并配 key）、mem_setup 从 hf-mirror.com 下载模型（SHA-256 校验）、内置零件安装器访问 GitHub/npm 并调用 dsh plugin add/remove 改写 profile、SMTP/飞书通知、双向的 QQ 机器人桥、以及默认开启的 edge-tts 在线语音回复（语音提问后把回复文本发往微软 Edge TTS，可在面板关闭）。语音/截图/热键仅 Windows。",
-    "descriptionEn": "Local, auditable long-term memory with query-aware recall and a review gate for untrusted writes; credentials never enter recall. Ships hold-to-talk voice (offline streaming ASR, optional SenseVoice final pass, screenshots, barge-in) and a desktop-pet bridge. Memory stays on disk; network paths: cloud ASR uploads audio to api.deepseek.com (opt-in via asr + key), mem_setup downloads models from hf-mirror.com (SHA-256 checked), the built-in parts installer reaches GitHub/npm and runs dsh plugin add/remove to edit the profile, SMTP/Feishu notifications, a two-way QQ bot bridge, and edge-tts online spoken replies (on by default after a voice question; can be turned off in the panel). Voice/screenshot/hotkey are Windows-only.",
+    "description": "会先审后记、带哈希链的本地记忆：每轮按你的话自动召回，写入先过闸门待审，凭证级内容不进检索。另带按住说话（本地流式识别，可选 SenseVoice 终稿重解、截图、开口即打断；需另装 sherpa-onnx-node 运行时 + mem_setup 下载的本地模型）与桌宠联动。记忆数据存本机；会联网的通道：云端 ASR 上传录音到 api.deepseek.com（需切 asr 并配 key）、mem_setup 从 hf-mirror.com 下载模型（SHA-256 校验）、内置零件安装器访问 GitHub/npm 并调用 dsh plugin add/remove 改写 profile、SMTP/飞书通知、双向 QQ 机器人桥（以上均可选），以及默认开启的 edge-tts 在线语音回复（语音提问后 5 分钟内把回复文本发往微软 Edge TTS，可在面板「语音」页签关闭；语音朗读依赖 dsh-pet 的 @andresaya/edge-tts）。语音/截图/热键仅 Windows。",
+    "descriptionEn": "Local, auditable long-term memory with query-aware recall and a review gate for untrusted writes; credentials never enter recall. Ships hold-to-talk voice (offline streaming ASR, optional SenseVoice final pass, screenshots, barge-in; needs sherpa-onnx-node runtime plus local models fetched by mem_setup) and a desktop-pet bridge. Memory stays on disk. Network paths (all opt-in except spoken replies): cloud ASR uploads audio to api.deepseek.com (after switching to asr with a key), mem_setup downloads models from hf-mirror.com (SHA-256 checked), the built-in parts installer reaches GitHub/npm and runs dsh plugin add/remove to edit the profile, SMTP/Feishu notifications, a two-way QQ bot bridge, and edge-tts online spoken replies, which are ON by default: within 5 minutes after a voice question the reply text is sent to Microsoft Edge TTS (turn off in the panel voice tab; playback relies on dsh-pet's @andresaya/edge-tts). Voice/screenshot/hotkey are Windows-only.",
     "repo": "https://github.com/z9134/dsh-sixlayer-memory",
     "npm": "dsh-sixlayer-memory",
-    "version": "2.21.1",
+    "version": "2.21.2",
     "category": "knowledge",
     "subcategory": "memory"
   },
