@@ -1471,6 +1471,18 @@
     "subcategory": "qa"
   },
   {
+    "id": "dsh-invest-workbench",
+    "name": "大烧货投资",
+    "nameEn": "DSH Invest Workbench",
+    "author": "LinXueyuanStdio",
+    "description": "一次装好的 DSH 投资组合包：装好带图表、自选、资产与策略执行的投资内核，并附带 72 个组件插件（含 60 个数据源与执行提供方）。",
+    "descriptionEn": "A one-install DSH investment bundle: installs the invest core with charts, watchlist, portfolio and strategy execution, plus 72 component plugins including 60 market-data and execution providers.",
+    "repo": "https://github.com/LinXueyuanStdio/dsh-invest",
+    "npm": "dsh-invest-workbench",
+    "version": "1.0.2",
+    "category": "tools"
+  },
+  {
     "id": "dsh-invoice-ledger",
     "name": "发票台账核对",
     "nameEn": "Invoice Ledger Check",
