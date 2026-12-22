@@ -870,6 +870,19 @@
     "subcategory": "qa"
   },
   {
+    "id": "dsh-decision",
+    "name": "DSH Decision",
+    "nameEn": "DSH Decision",
+    "author": "rainfun",
+    "description": "把 AI 的隐含决策做成提醒和侧栏卡片：原文证据、带理由的替代方案、通过一次 follow-up 送回修改，并在下一轮输出核验落实。",
+    "descriptionEn": "Reminder and sidebar cards for implicit AI decisions: verbatim evidence, alternatives with justification, one-follow-up revision, and next-turn verification.",
+    "repo": "https://github.com/hccccc01333/dsh-decision",
+    "npm": "@rainfun/dsh-decision",
+    "version": "1.3.0",
+    "category": "ui",
+    "subcategory": "panel"
+  },
+  {
     "id": "dsh-deepread",
     "name": "DeepRead 精读助手",
     "nameEn": "DeepRead Assistant",
