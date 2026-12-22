@@ -894,6 +894,19 @@
     "subcategory": "cleanup"
   },
   {
+    "id": "dsh-delete-history",
+    "name": "彻底删除历史对话",
+    "nameEn": "Delete History",
+    "author": "Shirohazju",
+    "description": "在侧栏或设置页批量永久删除选定的本地 DSH 历史对话，并清理子代理日志、工作区引用、缓存及不再被保留会话引用的附件。当前正在查看的会话受保护，删除不可恢复。",
+    "descriptionEn": "Permanently delete selected local DSH conversations from the sidebar or a batch settings page, including subagent logs, workspace references, caches, and attachments no longer referenced by surviving conversations. The current session is protected and deletion is irreversible.",
+    "repo": "https://github.com/Shirohazju/dsh-delete-history",
+    "npm": "dsh-delete-history",
+    "version": "1.0.0",
+    "category": "utility",
+    "subcategory": "cleanup"
+  },
+  {
     "id": "dsh-delete-session",
     "name": "会话删除",
     "nameEn": "Delete Session",
