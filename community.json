@@ -2278,6 +2278,17 @@
     "subcategory": "memory"
   },
   {
+    "id": "dsh-pet-garden",
+    "name": "桌宠花园",
+    "nameEn": "Pet Garden",
+    "author": "wxp4001234567-ai",
+    "description": "在 DSH 页面上放四只原创悬浮桌宠：云朵猫·团子、桃子章鱼·啵啵、薄荷小恐龙·芽芽和星月兔·露露。点一下会蹦跳、冒爱心并说一句台词；可按住拖动，或在聚焦后用方向键微调位置；右键桌宠花园的宠物或点右下角爪印按钮可打开花园面板，单独隐藏或召唤每只伙伴，也能一键让它们回到原位。纯客户端插件，没有 Host 路由、网络请求、遥测或模型调用，显示状态和位置只保存在本地浏览器；不依赖原有的鲸鱼桌宠。",
+    "descriptionEn": "Adds four original floating companions to the DSH page: Mochi the cloud cat, Bubbles the peach octopus, Sprout the mint dino, and Lulu the moon bunny. Click one to see it hop, burst with hearts or sparkles, and say a line; drag it to a new spot, or focus it and use the arrow keys. Right-click a Pet Garden pet or use the paw button at the bottom right to open the garden, hide or summon each companion, or bring everyone home. A client-only bundle with no host routes, network requests, telemetry, or model calls; visibility and positions stay in local browser storage, and it works alongside other desktop pets.",
+    "repo": "https://github.com/wxp4001234567-ai/dsh-pet-garden",
+    "category": "ui",
+    "subcategory": "render"
+  },
+  {
     "id": "dsh-pet-quota",
     "name": "宠物额度气泡",
     "nameEn": "Pet Quota Bubble",
