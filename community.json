@@ -2634,6 +2634,19 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-quality-loop",
+    "name": "Silbao AI Quality Assistant",
+    "nameEn": "Silbao AI Quality Assistant",
+    "author": "Monet-87",
+    "description": "用样例验证 SQL 查询和 JavaScript 模块，复算表格指标，并针对失败步骤提出一次局部修订。SQL 示例依赖 Python 和 SQLite，项目学习默认关闭。",
+    "descriptionEn": "Check SQL queries and JavaScript modules against examples, recompute spreadsheet metrics and isolate a failing step for one revision. SQL examples require Python with SQLite. Project learning is off by default.",
+    "repo": "https://github.com/Monet-87/dsh-quality-loop",
+    "npm": "dsh-quality-loop",
+    "version": "0.14.1",
+    "category": "tools",
+    "subcategory": "dev"
+  },
+  {
     "id": "dsh-quick-ask",
     "name": "侧边快速提问",
     "nameEn": "Side Quick Ask",
