@@ -3562,8 +3562,8 @@
     "name": "viaim 连接器",
     "nameEn": "viaim connector",
     "author": "RogerYu",
-    "description": "通过 viaim 的远程 MCP 服务器，把录音记录、转写和已有摘要接入 DeepSeek Harness：在插件页完成只读 OAuth 授权后，DSH 可按需读取你指定的记录，跨谈话追溯一个决定如何变化，引用原话与日期，并起草下一步。授权范围仅 records:read，不能增删改 viaim 数据，也不会录音、订阅实时事件、发送消息或在后台执行任务。需要带 MCP 管理器的 DSH；浏览器授权需在运行 DSH 的电脑上完成，每台主机对应一个 viaim 账号。",
-    "descriptionEn": "Connects viaim recordings, transcripts and existing summaries to DeepSeek Harness through viaim's remote MCP server. After a read-only OAuth sign-in from the Plugins page, DSH can read the records you select, trace how a decision changed across conversations, quote the wording and dates, and draft a follow-up. The only scope is records:read: it cannot create, edit or delete viaim data, and it does not record audio, subscribe to live events, send messages or run background tasks. Requires DSH with the MCP manager; browser sign-in must be completed on the machine running DSH, and one viaim account is supported per host.",
+    "description": "只读连接 viaim，让 DSH 对照录音转写和已有摘要，追溯决定如何变化，引用原话并起草跟进。",
+    "descriptionEn": "Connect viaim with read-only OAuth so DSH can compare transcripts and summaries, cite changes and draft follow-ups.",
     "repo": "https://github.com/RogerYu/dsh-viaim-connector",
     "category": "integration",
     "subcategory": "bridge"
