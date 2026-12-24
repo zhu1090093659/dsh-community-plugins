@@ -26,6 +26,17 @@
     "subcategory": "qa"
   },
   {
+    "id": "classics-atlas",
+    "name": "名著图谱",
+    "nameEn": "Classics Atlas",
+    "author": "naturalth2012",
+    "description": "中国古典名著知识图谱插件：一个插件装西游记（81 难任务链）、三国演义（势力编年）、红楼梦（家族网络）三部已就绪作品，另附 5 部筹备中占位书。侧边栏面板与 17 个 Agent 工具共用一套引擎：关系图谱与最短路径、中心性排名、纪元时间线、原文段落锚点、导读路径与带样本量的可复算统计（妖怪存活率、判词-命运映射）。每条记录标注史源层级（底本/史书/续书/影视/游戏）与核对状态，未核的显式标注。全书数据随插件打包，离线可用；仅 classics_ask_ai 发起模型请求，其余本地纯计算。",
+    "descriptionEn": "Chinese classics knowledge-graph plugin: one bundle with three ready books - Journey to the West (81-trial task chain), Romance of the Three Kingdoms (faction chronicle), Dream of the Red Chamber (family network) - plus five planned placeholders. One sidebar panel and 17 agent tools share a single engine: relation graphs with shortest paths, centrality, era timelines, passage anchors, curated reading paths and recomputable statistics (demon survival rate, prophecy-fate mapping). Every record carries a source layer (base text/history/sequel/film/game) and a verification state; unchecked records are labelled. All data ships offline; only classics_ask_ai issues a model request, the rest is local computation.",
+    "repo": "https://github.com/naturalth2012/classics-atlas",
+    "category": "knowledge",
+    "subcategory": "reading"
+  },
+  {
     "id": "client-resume-button",
     "name": "断点续跑按钮",
     "nameEn": "Resume Button",
