@@ -1974,6 +1974,19 @@
     "subcategory": "net"
   },
   {
+    "id": "dsh-muse-code",
+    "name": "Muse Code 订阅",
+    "nameEn": "Muse Code",
+    "author": "TheStreamCode",
+    "description": "将 Meta 的 Muse Code 订阅接入 DeepSeek Harness：声明内置 Meta 模型提供方路由，并新增 Muse Code OAuth 设置页与 /muse-login 设备码登录命令，无需手动复制密钥。",
+    "descriptionEn": "Connects Meta's Muse Code subscription to DeepSeek Harness: declares the shipped Meta provider route and adds the Muse Code OAuth settings page and /muse-login device-code sign-in command, with no manual key copying.",
+    "repo": "https://github.com/TheStreamCode/dsh-muse-code",
+    "npm": "@thestreamcode/dsh-muse-code",
+    "version": "0.4.4",
+    "category": "integration",
+    "subcategory": "external-ai"
+  },
+  {
     "id": "dsh-net-hub",
     "name": "网络中枢 Net Hub",
     "nameEn": "DSH Net Hub",
