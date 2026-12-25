@@ -2881,6 +2881,19 @@
     "subcategory": "dev"
   },
   {
+    "id": "dsh-search",
+    "name": "Quick Search 网页搜索",
+    "nameEn": "Quick Search",
+    "author": "TheStreamCode",
+    "description": "免费优先的网页搜索：为内置 web_search 与 web_fetch 提供搜索源，优先使用已配置密钥的 Exa、Tavily、Brave 或百度千帆，再回退到免密钥的 DuckDuckGo Lite 与 Bing；侧边栏页面管理引擎顺序和密钥，并附带时间筛选搜索、天气与 OpenAlex 学术工具。",
+    "descriptionEn": "Free-first web search: provides a search provider for the built-in web_search and web_fetch tools, using Exa, Tavily, Brave or Baidu Qianfan when their keys are configured, then falling back to keyless DuckDuckGo Lite and Bing; a Quick Search sidebar page manages engine order and keys, plus optional time-filtered search, weather and OpenAlex scholar tools.",
+    "repo": "https://github.com/TheStreamCode/dsh-search",
+    "npm": "@thestreamcode/dsh-search",
+    "version": "1.2.2",
+    "category": "tools",
+    "subcategory": "api"
+  },
+  {
     "id": "dsh-security-pack",
     "name": "插件安全技能包与门禁",
     "nameEn": "Plugin Security Pack & Gate",
