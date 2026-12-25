@@ -3161,6 +3161,17 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-soul",
+    "name": "灵魂记忆",
+    "nameEn": "Soul Memory",
+    "author": "Kuest10n",
+    "description": "面向 DSH 的本地优先长期记忆插件：记忆存于本机 SQLite，自动便签注入，支持画像、世界书、事实、进展四类记忆与全局/项目作用域，可回查原话核对出处；提供 7 个 soul_memory 工具和中英文管理页（审核、归档、导入导出），并与 billion context 长上下文插件三档（自动/开/关）共存。",
+    "descriptionEn": "A local-first long-term memory plugin for DSH: memories live in local SQLite, notes are injected automatically, and four memory kinds (profile, lore, fact, episode) work across global and project scopes with original-quote lookup for verification. Ships seven soul_memory tools and a bilingual admin page for review, archiving and import/export, with a three-mode (auto/on/off) coexistence setting for the billion context long-context plugin.",
+    "repo": "https://github.com/Kuest10n/dsh-soul",
+    "category": "knowledge",
+    "subcategory": "memory"
+  },
+  {
     "id": "dsh-source-cnki",
     "name": "中文文献记录",
     "nameEn": "Chinese Literature Records",
