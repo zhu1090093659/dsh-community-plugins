@@ -2582,6 +2582,19 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-prompt-enhancer",
+    "name": "提示词增强",
+    "nameEn": "Prompt Enhancer",
+    "author": "TheStreamCode",
+    "description": "在输入框中将草稿改写为更清晰、具体的提示词：模型选择器后出现 Enhance 按钮，就地改写且绝不发送消息；可选使用最近 10 条对话文本作为上下文，并支持固定改写模型与自定义系统提示词。",
+    "descriptionEn": "Rewrite a draft into a clearer, more specific prompt from the composer: an Enhance button after the model selector rewrites text in place without sending, optionally using up to the last 10 chat text messages as context, with an optional pinned model and editable system prompt.",
+    "repo": "https://github.com/TheStreamCode/dsh-prompt-enhancer",
+    "npm": "@thestreamcode/dsh-prompt-enhancer",
+    "version": "1.0.5",
+    "category": "ui",
+    "subcategory": "chat"
+  },
+  {
     "id": "dsh-protest-deadline",
     "name": "质疑与投诉期限核对",
     "nameEn": "Protest Deadline Register Check",
