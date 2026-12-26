@@ -3554,6 +3554,19 @@
     "subcategory": "panel"
   },
   {
+    "id": "dsh-whip-supervisor",
+    "name": "监工鞭策",
+    "nameEn": "Supervisor Whip",
+    "author": "caseclose",
+    "description": "Host-only 监工插件：当主模型连续多步只思考、调工具却不对用户输出可见文字时，由独立监督模型（默认 deepseek-account / deepseek-flash，可在插件设置页表单或 cordis.patch.yml 中修改为任意已配置模型；未登录 DeepSeek 账号且未修改时将走内置静态回退）结合现场工具名（支持识别 PTC 真实子工具）生成一句中文催促，经 agent.steer() 作为 notice 注入上下文（渲染为上下文提示行，不伪造用户气泡）。连续 2 步无文字触发步级催促（步级冷却 30s），收尾仍无文字时由 agent/turn-stopping 立即拦截（不受步级冷却限制）；连续无效催促 3 次自动熔断（开口即清零）、单轮硬上限 12 次，支持中途用户插话重置配额、每轮独立中止防跨轮注入与 agent/disposed 状态回收，跳过 subagent/side 会话，零运行时依赖。",
+    "descriptionEn": "Host-only supervisor plugin: when the main model keeps thinking and calling tools without writing user-visible text, an independent supervisor model (defaults to deepseek-account / deepseek-flash, configurable via the Settings UI schema or cordis.patch.yml; falls back to built-in static Chinese lines if unavailable or not signed in) writes a context-aware one-line Chinese nudge using recent tool names (including real PTC sub-tools) and injects it via agent.steer() as a notice (rendered as a context line, not a user bubble). Step-level triggers fire after 2 consecutive silent tool-only steps with a 30s cooldown, while agent/turn-stopping catches silent turn endings without waiting on the step cooldown; circuit-breaks after 3 consecutive silent nudges (reset on visible text) with a hard cap of 12 per turn, resets quota on mid-turn user steers, isolates per-turn cancellation and cleans up state on agent/disposed, skips subagent/side sessions, zero runtime dependencies.",
+    "repo": "https://github.com/caseclose/dsh-whip-supervisor",
+    "npm": "dsh-whip-supervisor",
+    "version": "0.2.0",
+    "category": "tools",
+    "subcategory": "model"
+  },
+  {
     "id": "dsh-widget-board",
     "name": "组件看板",
     "nameEn": "Widget Board",
