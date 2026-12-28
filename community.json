@@ -2647,6 +2647,19 @@
     "subcategory": "panel"
   },
   {
+    "id": "dsh-qwenwork-bridge-community",
+    "name": "DSH 千问办公 Bridge（社区维护版）",
+    "nameEn": "DSH QwenWork Bridge (community)",
+    "author": "xinmeiguo",
+    "description": "社区维护版：把千问办公（QwenWork）桌面端自带的模型接进 the agent runtime，复用本机登录态，带积分读数与每日签到。兼容 DSH 0.2.2-rc.3 至 0.4.x。",
+    "descriptionEn": "Community-maintained bridge that brings the QwenWork desktop app models into the agent runtime, reusing the local sign-in with a live credits badge and daily check-in.",
+    "repo": "https://github.com/xinmeiguo/dsh-qwenwork-bridge-community",
+    "npm": "dsh-qwenwork-bridge-community",
+    "version": "0.4.2",
+    "category": "model",
+    "subcategory": "provider"
+  },
+  {
     "id": "dsh-railway-window",
     "name": "铁路施工天窗台账核对",
     "nameEn": "Railway Work Window Check",
