@@ -3521,6 +3521,19 @@
     "subcategory": "context"
   },
   {
+    "id": "dsh-topbar-tasks",
+    "name": "顶栏任务面板",
+    "nameEn": "Top Bar Tasks",
+    "author": "zjh19921008",
+    "description": "把顶部工具栏变成任务看板：任意会话可钉到顶栏，随时切换正在跑的任务并直达其最新输出；按工作目录聚合运行中的子 Agent、定时任务与后台作业，状态徽标一眼可见（等待回答优先高亮），点击即跳转对应会话。",
+    "descriptionEn": "Turns the top bar into a task board: pin any session to it to switch between running tasks and jump straight to each one's latest output; aggregates active subagents, scheduled jobs and background work by working directory with at-a-glance status badges (awaiting-answer highlighted), and clicking any entry opens its session.",
+    "repo": "https://github.com/zjh19921008/dsh-topbar-tasks",
+    "npm": "dsh-topbar-tasks",
+    "version": "0.2.2",
+    "category": "ui",
+    "subcategory": "panel"
+  },
+  {
     "id": "dsh-tender-extract",
     "name": "招标文件条款摘录核对",
     "nameEn": "Tender Clause Extract Check",
