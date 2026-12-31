@@ -3988,6 +3988,16 @@
     "subcategory": "browser"
   },
   {
+    "id": "maoxuan-conduct",
+    "name": "全局行为准则（毛选方法论）",
+    "nameEn": "Global Code of Conduct (Mao Methodology)",
+    "author": "SherlockRen",
+    "description": "将 AI Agent 行为准则（毛选方法论·精简版）注册为全局系统提示词 section，对所有会话中的主智能体与子智能体生效：先调查再发言、断言可追溯、抓主要矛盾、实践检验、最小必要等 12 条核心准则，外加硬边界与交付前自检清单。不改动 DSH 核心，安装后无需额外配置。",
+    "descriptionEn": "Registers the AI agent code of conduct (Mao Zedong methodology, concise edition) as a global system-prompt section applied to every main agent and sub agent in every session: 12 core principles (investigate before speaking, traceable claims, main contradiction, verify by practice, minimal necessity, and more) plus hard boundaries and a pre-delivery checklist. Does not modify DSH core; no extra configuration after install.",
+    "repo": "https://github.com/SherlockRen/dsh-maoxuan-conduct",
+    "category": "utility"
+  },
+  {
     "id": "omni-desktop-mcp",
     "name": "Omni Desktop 桌面自动化 MCP",
     "nameEn": "Omni Desktop MCP",
