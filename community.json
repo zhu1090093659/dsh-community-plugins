@@ -3228,6 +3228,17 @@
     "subcategory": "sync"
   },
   {
+    "id": "dsh-session-wipe",
+    "name": "会话彻底删除",
+    "nameEn": "Session wipe",
+    "author": "xiaofang1998",
+    "description": "在侧栏会话右键菜单加入「彻底删除会话」，并在已归档会话的右键菜单提供「彻底删除全部已归档会话」。确认后先释放运行中的相关会话，再删除该会话及其后代子代理的持久化日志目录、缓存投影，并触发搜索索引重新对账；同时清理归档、置顶和成员关系。操作不可撤销，分叉会话不随父会话删除。不删除共享附件、定时与自动化任务记录、外部工作树或项目文件、工作区本身。只支持默认 JSONL 持久化，不提供跨进程锁协调。",
+    "descriptionEn": "Adds Delete session permanently to the sidebar session context menu and Permanently delete all archived sessions to the archived-session menu. After confirmation it releases affected running sessions, then removes each session and its descendant subagents' persistent log directories and cached projections, and triggers search-index reconciliation; archive, pin and membership records are cleared. Deletion is irreversible; forks are independent and survive their parent. Shared attachments, scheduled and automation task records, external worktrees, project files and the workspace itself are preserved. Supports only the default JSONL persistence and provides no cross-process lock coordination.",
+    "repo": "https://github.com/xiaofang1998/dsh-session-wipe",
+    "category": "utility",
+    "subcategory": "cleanup"
+  },
+  {
     "id": "dsh-settlement-docs",
     "name": "结算资料核对",
     "nameEn": "Settlement Docs Check",
