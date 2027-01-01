@@ -1551,6 +1551,17 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-image-gen",
+    "name": "生图",
+    "nameEn": "Image generation",
+    "author": "xiaofang1998",
+    "description": "用已配置的生图模型按提示词生成图片，并在当前模型支持图片输入时内联显示；也可以交给后台队列并继续对话。提供同步的 image_generate、异步的 image_task 和查询状态的 image_task_status。默认路由为 cloudbase/hy-image-v3.5-preview，调用已配置的模型提供方；每次生成都会消耗该提供方的调用额度，图片保存到工作目录的 outputs/images（可改目录）并写入 DSH 附件库，附件写入失败时保留本地文件，后台任务记录在 $DSH_HOME/image-gen/jobs。只支持文生图，不支持参考图；画幅、分辨率和风格通过提示词请求，模型不保证完全遵守；4K 图超出附件库上限时只保留本地文件。",
+    "descriptionEn": "Generates images from a prompt with your configured image model and displays them inline when the current model accepts image input; generation can also run in a background queue while the conversation continues. Adds synchronous image_generate, asynchronous image_task and image_task_status. The default route is cloudbase/hy-image-v3.5-preview and calls your configured provider, so each generation consumes that provider's quota. Images are saved under the working directory's outputs/images (overridable) and attached to DSH; attachment failure leaves the local files, and background job records are stored under $DSH_HOME/image-gen/jobs. Text-to-image only, with no reference-image input. Aspect ratio, resolution and style are prompt hints the model may not follow; 4K images over the attachment limit remain local-only.",
+    "repo": "https://github.com/xiaofang1998/dsh-image-gen",
+    "category": "tools",
+    "subcategory": "model"
+  },
+  {
     "id": "dsh-image-integrity",
     "name": "图像完整性检查",
     "nameEn": "Image Integrity Check",
