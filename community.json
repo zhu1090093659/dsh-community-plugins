@@ -3482,6 +3482,17 @@
     }
   },
   {
+    "id": "dsh-task-gate",
+    "name": "任务门禁",
+    "nameEn": "Task gate",
+    "author": "xiaofang1998",
+    "description": "把任务目标、计划、清单、阻塞和验收证据按项目保存在 .dsh/tasks，换会话可继续。task_verify 通过当前 Agent 的 pwsh/bash 工具执行检查，沿用会话的审批与沙箱；只有验收范围仍然有效且全部检查通过，task_complete 才写入完成。默认 soft 模式只约束本插件的完成操作，hard 模式还拦截已绑定的 goal 完成；默认移除用户指定的验收项需批准，跳过验证默认关闭，开启后也需用户批准。",
+    "descriptionEn": "Persists a task goal, plan, checklist, blockers and verification evidence per project under .dsh/tasks so work can resume in another session. task_verify runs checks through the current agent's pwsh/bash tools with the session's approvals and sandbox; task_complete succeeds only while the verified scope is fresh and every check passes. Default soft enforcement constrains this plugin's completion only, while hard also blocks completion of a bound goal. By default, removing user-specified acceptance items requires approval; waivers are off by default and still require user approval when enabled.",
+    "repo": "https://github.com/xiaofang1998/dsh-task-gate",
+    "category": "tools",
+    "subcategory": "dev"
+  },
+  {
     "id": "dsh-taskfold",
     "name": "任务折叠",
     "nameEn": "Taskfold",
