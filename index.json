@@ -10092,6 +10092,42 @@
       ]
     },
     {
+      "name": "@resido/dsh",
+      "title": {
+        "en": "Resido",
+        "zh": "Resido 上下文治理"
+      },
+      "description": {
+        "en": "Local-first context governance plugin for long DSH sessions (pure Node.js 24 + SQLite, zero external runtime dependencies): compacts noise with SNR and provider-aware KV cache gating while preserving hard constraints and active execution plans; includes push recall (FTS5, entity graph, bi-temporal recall, optional HTTP embeddings), a 4-view 5-language workbench, /resido commands, and SQLite agent tools (3 core tools by default under toolProfile=core, 7 under full). No DSH core changes; requires dsh >=0.2.0-rc.2.",
+        "zh": "面向 DSH 长会话的本地上下文治理插件（纯 Node 24 + SQLite，零外部依赖）：按信噪比与 Provider KV 缓存代价自动压缩噪声、保留硬约束与执行计划；支持 Push 召回（FTS5 + 实体图谱 + 双时态 + 可选 HTTP Embedding）、4 视图 5 语言工作台、/resido 命令与本地 SQLite 工具（默认 toolProfile=core 注册 3 个高频工具，可选 full 注册 7 个）。不修改 DSH 核心，需要 dsh >=0.2.0-rc.2。"
+      },
+      "author": "ziyingzhishang",
+      "repository": {
+        "url": "https://github.com/ziyingzhishang/resido"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "context"
+        ],
+        "labels": [
+          "community"
+        ],
+        "sortKeys": {
+          "rank": 279
+        }
+      },
+      "versions": [
+        {
+          "version": "0.7.0",
+          "publishTimestamp": 1798502400,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
       "name": "rss-pal-dsh",
       "title": {
         "en": "RSS Pal"
@@ -10113,7 +10149,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 279
+          "rank": 280
         }
       },
       "versions": [
@@ -10149,7 +10185,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 280
+          "rank": 281
         }
       },
       "versions": [
@@ -10185,7 +10221,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 281
+          "rank": 282
         }
       },
       "versions": [
@@ -10221,7 +10257,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 282
+          "rank": 283
         }
       },
       "versions": [
@@ -10257,7 +10293,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 283
+          "rank": 284
         }
       },
       "versions": [
@@ -10293,7 +10329,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 284
+          "rank": 285
         }
       },
       "versions": [

@@ -4062,6 +4062,19 @@
     "subcategory": "dev"
   },
   {
+    "id": "resido",
+    "name": "Resido 上下文治理",
+    "nameEn": "Resido",
+    "author": "ziyingzhishang",
+    "description": "面向 DSH 长会话的本地上下文治理插件（纯 Node 24 + SQLite，零外部依赖）：按信噪比与 Provider KV 缓存代价自动压缩噪声、保留硬约束与执行计划；支持 Push 召回（FTS5 + 实体图谱 + 双时态 + 可选 HTTP Embedding）、4 视图 5 语言工作台、/resido 命令与本地 SQLite 工具（默认 toolProfile=core 注册 3 个高频工具，可选 full 注册 7 个）。不修改 DSH 核心，需要 dsh >=0.2.0-rc.2。",
+    "descriptionEn": "Local-first context governance plugin for long DSH sessions (pure Node.js 24 + SQLite, zero external runtime dependencies): compacts noise with SNR and provider-aware KV cache gating while preserving hard constraints and active execution plans; includes push recall (FTS5, entity graph, bi-temporal recall, optional HTTP embeddings), a 4-view 5-language workbench, /resido commands, and SQLite agent tools (3 core tools by default under toolProfile=core, 7 under full). No DSH core changes; requires dsh >=0.2.0-rc.2.",
+    "repo": "https://github.com/ziyingzhishang/resido",
+    "npm": "@resido/dsh",
+    "version": "0.7.0",
+    "category": "tools",
+    "subcategory": "context"
+  },
+  {
     "id": "rss-pal-dsh",
     "name": "RSS Pal",
     "nameEn": "RSS Pal",
