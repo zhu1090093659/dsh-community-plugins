@@ -3521,19 +3521,6 @@
     "subcategory": "context"
   },
   {
-    "id": "dsh-topbar-tasks",
-    "name": "顶栏任务面板",
-    "nameEn": "Top Bar Tasks",
-    "author": "zjh19921008",
-    "description": "把顶部工具栏变成任务看板：任意会话可钉到顶栏，随时切换正在跑的任务并直达其最新输出；按工作目录聚合运行中的子 Agent、定时任务与后台作业，状态徽标一眼可见（等待回答优先高亮），点击即跳转对应会话。",
-    "descriptionEn": "Turns the top bar into a task board: pin any session to it to switch between running tasks and jump straight to each one's latest output; aggregates active subagents, scheduled jobs and background work by working directory with at-a-glance status badges (awaiting-answer highlighted), and clicking any entry opens its session.",
-    "repo": "https://github.com/zjh19921008/dsh-topbar-tasks",
-    "npm": "dsh-topbar-tasks",
-    "version": "0.2.2",
-    "category": "ui",
-    "subcategory": "panel"
-  },
-  {
     "id": "dsh-tender-extract",
     "name": "招标文件条款摘录核对",
     "nameEn": "Tender Clause Extract Check",
@@ -3619,6 +3606,19 @@
     "repo": "https://github.com/xiaofang1998/dsh-tool-budget",
     "category": "tools",
     "subcategory": "context"
+  },
+  {
+    "id": "dsh-topbar-tasks",
+    "name": "顶栏任务面板",
+    "nameEn": "Top Bar Tasks",
+    "author": "zjh19921008",
+    "description": "在会话头部上方加一条细任务栏：未归档、非空白、非子智能体的会话可钉到顶栏并在完成后保留（钉子保存在浏览器本地），随时切换正在跑的任务；横列展示带工作区标签的会话状态徽标（运行、待审批/提问、未读完成等，运行中排最前，最多 24 个），点击即打开对应会话，无待关注项且无钉子时自动隐藏。",
+    "descriptionEn": "Adds a slim bar above the conversation header: pin non-archived, non-blank, non-subagent sessions to keep them in the bar after completion (pins are stored locally in the browser) and switch between running tasks; lists session status chips tagged by workspace (running, awaiting approval/question, unread completion, and more, running first, up to 24 chips), clicking a chip opens its session, and the bar hides itself when nothing needs attention and nothing is pinned.",
+    "repo": "https://github.com/zjh19921008/dsh-topbar-tasks",
+    "npm": "dsh-topbar-tasks",
+    "version": "0.3.3",
+    "category": "ui",
+    "subcategory": "panel"
   },
   {
     "id": "dsh-trae-relay",

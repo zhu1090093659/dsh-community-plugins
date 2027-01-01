@@ -9049,6 +9049,42 @@
       ]
     },
     {
+      "name": "dsh-topbar-tasks",
+      "title": {
+        "en": "Top Bar Tasks",
+        "zh": "顶栏任务面板"
+      },
+      "description": {
+        "en": "Adds a slim bar above the conversation header: pin non-archived, non-blank, non-subagent sessions to keep them in the bar after completion (pins are stored locally in the browser) and switch between running tasks; lists session status chips tagged by workspace (running, awaiting approval/question, unread completion, and more, running first, up to 24 chips), clicking a chip opens its session, and the bar hides itself when nothing needs attention and nothing is pinned.",
+        "zh": "在会话头部上方加一条细任务栏：未归档、非空白、非子智能体的会话可钉到顶栏并在完成后保留（钉子保存在浏览器本地），随时切换正在跑的任务；横列展示带工作区标签的会话状态徽标（运行、待审批/提问、未读完成等，运行中排最前，最多 24 个），点击即打开对应会话，无待关注项且无钉子时自动隐藏。"
+      },
+      "author": "zjh19921008",
+      "repository": {
+        "url": "https://github.com/zjh19921008/dsh-topbar-tasks"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "panel"
+        ],
+        "labels": [
+          "community"
+        ],
+        "sortKeys": {
+          "rank": 250
+        }
+      },
+      "versions": [
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1798502400,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-translate",
       "title": {
         "en": "Parameter Translation",
@@ -9071,7 +9107,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 250
+          "rank": 251
         }
       },
       "versions": [
@@ -9107,7 +9143,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 251
+          "rank": 252
         }
       },
       "versions": [
@@ -9143,7 +9179,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 252
+          "rank": 253
         }
       },
       "versions": [
@@ -9179,7 +9215,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 253
+          "rank": 254
         }
       },
       "versions": [
@@ -9214,7 +9250,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 254
+          "rank": 255
         }
       },
       "versions": [
@@ -9250,7 +9286,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 255
+          "rank": 256
         }
       },
       "versions": [
@@ -9286,7 +9322,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 256
+          "rank": 257
         }
       },
       "versions": [
@@ -9322,7 +9358,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 257
+          "rank": 258
         }
       },
       "versions": [
@@ -9358,7 +9394,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 258
+          "rank": 259
         }
       },
       "versions": [
@@ -9394,7 +9430,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 259
+          "rank": 260
         }
       },
       "versions": [
@@ -9430,7 +9466,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 260
+          "rank": 261
         }
       },
       "versions": [
@@ -9466,7 +9502,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 261
+          "rank": 262
         }
       },
       "versions": [
@@ -9502,7 +9538,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 262
+          "rank": 263
         }
       },
       "versions": [
@@ -9538,7 +9574,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 263
+          "rank": 264
         }
       },
       "versions": [
@@ -9574,7 +9610,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 264
+          "rank": 265
         }
       },
       "versions": [
@@ -9610,7 +9646,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 265
+          "rank": 266
         }
       },
       "versions": [
@@ -9646,7 +9682,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 266
+          "rank": 267
         }
       },
       "versions": [
@@ -9682,7 +9718,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 267
+          "rank": 268
         }
       },
       "versions": [
@@ -9718,7 +9754,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 268
+          "rank": 269
         }
       },
       "versions": [
@@ -9754,7 +9790,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 269
+          "rank": 270
         }
       },
       "versions": [
@@ -9790,7 +9826,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 270
+          "rank": 271
         }
       },
       "versions": [
@@ -9826,7 +9862,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 271
+          "rank": 272
         }
       },
       "versions": [
@@ -9862,7 +9898,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 272
+          "rank": 273
         }
       },
       "versions": [
@@ -9898,7 +9934,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 273
+          "rank": 274
         }
       },
       "versions": [
@@ -9934,7 +9970,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 274
+          "rank": 275
         }
       },
       "versions": [
@@ -9970,7 +10006,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 275
+          "rank": 276
         }
       },
       "versions": [
@@ -10006,7 +10042,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 276
+          "rank": 277
         }
       },
       "versions": [
@@ -10042,7 +10078,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 277
+          "rank": 278
         }
       },
       "versions": [
@@ -10077,7 +10113,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 278
+          "rank": 279
         }
       },
       "versions": [
@@ -10113,7 +10149,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 279
+          "rank": 280
         }
       },
       "versions": [
@@ -10149,7 +10185,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 280
+          "rank": 281
         }
       },
       "versions": [
@@ -10185,7 +10221,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 281
+          "rank": 282
         }
       },
       "versions": [
@@ -10221,7 +10257,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 282
+          "rank": 283
         }
       },
       "versions": [
@@ -10257,7 +10293,7 @@
           "community"
         ],
         "sortKeys": {
-          "rank": 283
+          "rank": 284
         }
       },
       "versions": [
