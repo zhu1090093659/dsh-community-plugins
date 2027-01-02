@@ -13,6 +13,17 @@
     "subcategory": "remote"
   },
   {
+    "id": "alflow-workbench",
+    "name": "AlFlow 工作台（开源版）",
+    "nameEn": "AlFlow Workbench (open-source edition)",
+    "author": "alflow-team",
+    "description": "DeepSeek Harness 的本地优先工单看板：workflow 节点流转、每票 git worktree、角色子代理（调用会消耗模型额度）、合并助手与收件箱；开源版不含登录与跨设备同步。默认开启自动更新检查：启动 20 秒后首查，之后每 5 分钟请求 https://alflow.cn/sync/workbench/update.json，下载安装需用户确认，ALFLOW_WORKBENCH_AUTO_UPDATE=0 可关闭；面板「⋯ → 完整版」会打开 https://alflow.cn。",
+    "descriptionEn": "Local-first ticket board and workflow workbench for DeepSeek Harness: workflow-driven node states, per-ticket git worktrees, role subagents (they consume your model quota), merge helpers and a local inbox. Open-source edition without login or cross-device sync. Auto-update checks are on by default: first check 20s after startup, then about every 5 minutes against https://alflow.cn/sync/workbench/update.json; downloads require your confirmation; disable with ALFLOW_WORKBENCH_AUTO_UPDATE=0. The panel menu 「⋯ → 完整版」 opens https://alflow.cn.",
+    "repo": "https://github.com/alflow-team/dsh-workbench-alflow",
+    "category": "ui",
+    "subcategory": "panel"
+  },
+  {
     "id": "bloomtutor-dsh",
     "name": "BloomTutor 学习导师",
     "nameEn": "BloomTutor",
