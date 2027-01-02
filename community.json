@@ -3738,7 +3738,7 @@
     "descriptionEn": "A report card under every completed reply: tool calls and failures, model call count and token spend, files touched, and what this turn newly finished. When a task list exists it adds a plan progress bar grouped by stage (mark items with a stage prefix) with each stage foldable, and a turn that carried the previous list forward says which turn it came from. Everything is derived from the session log on the host: no model calls, no token cost.",
     "repo": "https://github.com/NethielChou/dsh-turn-report",
     "npm": "@nethiel/dsh-turn-report",
-    "version": "0.1.4",
+    "version": "0.1.6",
     "category": "ui",
     "subcategory": "panel"
   },
