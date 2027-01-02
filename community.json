@@ -913,7 +913,7 @@
     "descriptionEn": "Announces estimated turn costs in CNY in DSH Web using bundled local audio, defaulting to the Dabaifan voice with an optional Alipay voice; can prefer per-turn costs from dsh-cost-meter or estimate from usage and model prices. Provides volume, quiet hours and a minimum amount. No TTS service; estimates are not billing records. Preview once in settings to unlock browser audio; requires an open page and may be delayed in background tabs. Code is MIT; the bundled Alipay clips come from Reathin/XVoice (which ships no licence), the Dabaifan voice is a second-hand creation cloned from MiMo and the icon is fan art, so these assets are not redistributed under the plugin's MIT grant and are for personal, non-commercial use with this plugin only.",
     "repo": "https://github.com/gongfpp/dsh-cost-voice",
     "npm": "dsh-cost-voice",
-    "version": "1.2.0",
+    "version": "1.3.1",
     "category": "utility",
     "subcategory": "notify"
   },
@@ -1923,7 +1923,7 @@
     "descriptionEn": "Shows a Kobe iced-tea side popup and reports per-turn costs or token counts with bundled offline audio. The voice switches between four emotion tiers by amount, and the ten most common amounts in both CNY and USD play as whole-sentence takes (400 takes in total). Uses dsh-cost-meter when present, otherwise estimates each request from native usage and public prices, labeled as an estimate. Includes twenty cost phrases, four token phrases, CNY/USD, two-decimal ceiling rounding and custom previews; no runtime TTS service or API key. The code is MIT-licensed; the bundled Kobe portrait, icons and pre-made voice clips are not redistributed under that MIT grant and are for personal, non-commercial use with this plugin only. When it has to estimate a cost itself it fetches a public price table from raw.githubusercontent.com (Han-1413141/dsh-cost-meter) and the USD/CNY rate from open.er-api.com, at most once a day, and sends no session data.",
     "repo": "https://github.com/gongfpp/dsh-man-report",
     "npm": "dsh-man-report",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "category": "utility",
     "subcategory": "notify"
   },
@@ -2235,11 +2235,11 @@
     "name": "小说摸鱼",
     "nameEn": "Novel Fish",
     "author": "gongfpp",
-    "description": "面向 DSH Web 0.2.x，兼容区间 >=0.2.1-rc.2 <0.3.0-0（真实页面验收在 0.2.2-alpha.2；0.2.2-rc.1 由只读宿主契约探针跑过 7 项检查）。主动展开选中的原生聊天区域时，在真实内容下方追加本地 EPUB、TXT、Markdown 小说片段；按书保存进度，不将小说发送给模型。无独立阅读页，EPUB 只显示文字。",
-    "descriptionEn": "For DSH Web 0.2.x within the range >=0.2.1-rc.2 <0.3.0-0 (real page acceptance ran on 0.2.2-alpha.2; 0.2.2-rc.1 passed the read-only host contract probe with 7 checks). Explicitly expanding selected native chat regions appends local EPUB, TXT and Markdown novel passages below real content. Per-book progress; no novel text sent to the model, no standalone reader, text-only EPUB.",
+    "description": "小说摸鱼：主动展开选中的原生聊天区域时，在保留真实思考和工具输出的下方阅读本地 EPUB、TXT、Markdown 小说；支持按书保存进度、自选阅读区域类型、可选的鼠标滚轮翻页与按章节跳转，小说不发送给模型，数据只存本地。",
+    "descriptionEn": "Novel Fish: when a selected native chat region is explicitly expanded, shows a local EPUB, TXT or Markdown reading box below the real reasoning and tool output; keeps per-book progress, lets you choose which region types are readable, and offers optional wheel paging and chapter jumps. Novel text is not sent to the model and stays in the browser.",
     "repo": "https://github.com/gongfpp/dsh-novel-fish",
     "npm": "@gongfpp/dsh-novel-fish",
-    "version": "1.2.1",
+    "version": "1.4.0",
     "category": "ui",
     "subcategory": "render"
   },
